@@ -1,0 +1,25 @@
+# Local application data and private admin records
+*.db
+*.sqlite
+*.sqlite3
+data/admin_desk.db
+backups/
+*.bak
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
